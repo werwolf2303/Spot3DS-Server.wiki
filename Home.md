@@ -1,8 +1,9 @@
-Welcome to the Spot3DS-Server wiki!
+<h2>Documentation of the Spot3DS-Server</h2>
 
-Server port: 560
+<h3>Server port: 560</h3>
 
-Server responses:
+<h3>Server responses:</h3>
 
-Search for video and download: "<serverip>:560/json?search='videoname'" returns filename
-Download Spotify track: "<serverip>:560/<trackurl>" returns filename
+Search for video and download: "SERVER-IP:560/json?search='videoname'" returns filename
+Download Spotify track: "SERVER-IP:560/<trackurl>" returns filename
+Remove all videos and tracks: "SERVER-IP:560/finish"
